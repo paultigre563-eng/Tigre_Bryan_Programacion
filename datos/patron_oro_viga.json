@@ -1,0 +1,9 @@
+{
+  "descripcion": "Patrón oro SMath Studio - viga oficial L=15 m, P=-20 kN en x=5 m, q=-10 kN/m en [0,15] m",
+  "L": 15.0,
+  "cargas_puntuales": [[-20.0, 5.0]],
+  "cargas_distribuidas": [[-10.0, 0.0, 15.0]],
+  "R_A": 88.3333333,
+  "R_B": 81.6666667,
+  "tolerancia_pct": 0.01
+}

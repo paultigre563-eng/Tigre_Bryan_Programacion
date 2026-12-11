@@ -1,0 +1,10 @@
+*NUDOS
+NUDO X_m Y_m Cx_kN Cy_kN ApoyoX ApoyoY
+1 0.0 0.0 0.0 0.0 0 1
+2 3.0 4.0 0.0 -8.0 0 0
+3 6.0 0.0 0.0 0.0 0 1
+*BARRAS
+BARRA N1 N2
+1 1 2
+2 2 3
+3 1 3
